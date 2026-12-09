@@ -12,9 +12,8 @@
   <a href="https://tangjieh.github.io/RATR/" target="_blank">
     <img src="https://img.shields.io/badge/Project-Page-4C9A2A?style=flat-square" alt="Project Page">
   </a>
-
   <a href="https://arxiv.org/html/2611.00551" target="_blank">
-    <img src="https://img.shields.io/badge/Paper-Coming%20Soon-2F6FB0?style=flat-square" alt="Paper">
+    <img src="https://img.shields.io/badge/Paper-arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv Paper">
   </a>
 </p>
 
