@@ -13,7 +13,7 @@
     <img src="https://img.shields.io/badge/Project-Page-4C9A2A?style=flat-square" alt="Project Page">
   </a>
 
-  <a href="#" target="_blank">
+  <a href="https://arxiv.org/html/2611.00551" target="_blank">
     <img src="https://img.shields.io/badge/Paper-Coming%20Soon-2F6FB0?style=flat-square" alt="Paper">
   </a>
 </p>
